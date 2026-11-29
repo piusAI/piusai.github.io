@@ -47,7 +47,11 @@ do
 ```
 
 
-#### string 자주 쓰는 것들
+#### string 자주 쓰는 것들 
+
+`substr`, `reverse`, `find`이렇게 3개는 꼭 외우기 ! 
+
+
 ```cpp
 s.size(); s.length();
 s.substr(2,3); //2번 index부터 3글자
@@ -85,3 +89,6 @@ s.substr(0, 3)   // "abc"   0번부터 3글자
 s.substr(2, 3)   // "cde"   2번부터 3글자 (2~3번이 아님!)
 s.substr(2)      // "cdef"  2번부터 끝까지
 ```
+
+- 시작지점으로부터 몇개 문자열 뽑아내는가
+- 시작지점만 두면 마지막까지 다 뽑아낸다
