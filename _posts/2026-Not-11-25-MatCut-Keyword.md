@@ -16,7 +16,7 @@ author: PIUS
 #### Manifold
 <table width="100%" style="table-layout: fixed; border-collapse: collapse; border: none;"> <tr style="border: none;"> <td width="50%" style="text-align: center; border: none; padding: 5px;"> <img src="/assets/postimg/Graphics/MatCut/Manifold.png" alt="Manifold" style="width: 100%; max-width: 100%; height: auto;"> <br></td> </tr> </table>
 
-Proxy Mesh는 형상 분석을 위해서만 사용, 최종 분할은 원본 메시에서 진행
+- Proxy Mesh : 형상 분석을 위해서만 사용, 최종 분할은 원본 메시에서 진행
 
 <table width="100%" style="table-layout: fixed; border-collapse: collapse; border: none;"> <tr style="border: none;"> <td width="50%" style="text-align: center; border: none; padding: 5px;"> <img src="/assets/postimg/Graphics/MatCut/EvidenceTransfer.svg" alt="EvidenceTransfer" style="width: 100%; max-width: 100%; height: auto;"> <br></td> </tr> </table>
 원본 Face의 중심점과 각 Medial Patch를 구성하는 구 표면 사이의 거리를 계산하는 개념도
@@ -153,3 +153,24 @@ Intersection over Union
 <table width="100%" style="table-layout: fixed; border-collapse: collapse; border: none;"> <tr style="border: none;"> <td width="50%" style="text-align: center; border: none; padding: 5px;"> <img src="/assets/postimg/Graphics/MatCut/IoU.svg" alt="IoU" style="width: 100%; max-width: 100%; height: auto;"> <br></td> </tr> </table>
 정답 영역과 예측 영역이 얼마나 겹치는가?
 
+
+
+
+---
+
+`Q-MAT` `SEG-MAT`
+
+
+<table width="100%" style="table-layout: fixed; border-collapse: collapse; border: none;">
+  <tr style="border: none;">
+    <td width="33.33%" style="text-align: center; border: none; padding: 5px;">
+      <img src="/assets/postimg/Graphics/MatCut/Voronoi.svg" alt="Voronoi" style="width: 100%; max-width: 100%; height: auto;">
+      <br><b>Voronoi</b>
+    </td>
+    <td width="33.33%" style="text-align: center; border: none; padding: 5px;">
+      <img src="/assets/postimg/Graphics/MatCut/Matfracture.svg" alt="Matfracture" style="width: 100%; max-width: 100%; height: auto;">
+      <br><b>Matfracture</b>
+    </td>
+  </tr>
+</table>
+.
